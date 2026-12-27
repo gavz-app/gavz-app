@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="1024" height="1024">
+  <title>RedFelt — Four keys</title>
+  <path fill="#17171d" d="M0 36V28A28 28 0 0 1 28 0H100A28 28 0 0 1 128 28V36Z"/>
+  <path fill="#fffaf0" d="M0 34H128V100A28 28 0 0 1 100 128H28A28 28 0 0 1 0 100Z"/>
+  <path stroke="#17171d" stroke-width="2" d="M32 80V128M64 80V128M96 80V128"/>
+  <path fill="#17171d" d="M23 40H41V88Q41 91 38 91H26Q23 91 23 88ZM55 40H73V88Q73 91 70 91H58Q55 91 55 88ZM87 40H105V88Q105 91 102 91H90Q87 91 87 88Z"/>
+  <path fill="#f41c3f" d="M0 32H128V40H0Z"/>
+</svg>
